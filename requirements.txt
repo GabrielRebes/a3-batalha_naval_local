@@ -1,0 +1,13 @@
+#Nao comentar o fastapi==0.104.1 e o uvicorn[standard]
+fastapi==0.104.1
+uvicorn[standard]
+
+#python -m venv .venv
+#.\.venv\Scripts\Activate.ps1
+#python -m pip install mpi4py
+#python -m pip install fastapi[all]
+#pip install pytest
+
+#python -m uvicorn src.main:app --reload
+#python -m uvicorn src.main:app --host 0.0.0.0 --port 8808
+
