@@ -1,3 +1,8 @@
+#copia do projeto batalha naval local
+#link do repositorio original:
+
+
+
 # rest -> as chamadas partem apenas do cliente, !! modelo reativo
 
 # Conectando com o serviço, lhe entregando a lista de jogadores. Substitua o "localhost" 
